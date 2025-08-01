@@ -1,0 +1,13 @@
+GET http://localhost:5295
+
+###
+GET http://localhost:5295/users/1/posts/foo-bar
+
+###
+GET http://localhost:5295/products/1
+
+###
+GET http://localhost:5295/report
+
+###
+GET http://localhost:5295/store/mobile/1/images/img/phone.png
